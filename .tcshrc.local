@@ -1,0 +1,4 @@
+#
+# dot.tcshrc.local
+# 
+set prompt="[%{\033[1;49;32m%}%/%{\033[0;0;0m%}] wut? >"
